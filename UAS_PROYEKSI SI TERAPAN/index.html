@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Warung Makan Lezat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h2>🍴 Warung Makan <span>Lezat</span></h2>
+</header>
+<h3>🛒 Keranjang</h3>
+<div id="keranjang">
+  <p id="kosong">Keranjang masih kosong</p>
+  <ul id="daftar-keranjang"></ul>
+  <h3 id="total">Total: Rp 0</h3>
+</div>
+<button onclick="tambahKeranjang('Pisang Goreng', 15000)">
+  Pesan Sekarang
+</button>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <span class="badge">Restoran Terfavorit 2024</span>
+    <h1>Kelezatan <br><span>Asli Indonesia</span></h1>
+    <p>Nikmati harmoni bumbu rempah warisan leluhur</p>
+  </div>
+</section>
+
+ <button class="btn-pesan" onclick="pesanMenu('Pisang Goreng Keju', 18000)">
+    Pesan Sekarang
+  </button>
+</div>
+
+<!-- MENU -->
+<section class="menu">
+  <h3>DAFTAR RASA</h3>
+  <h2>Pilih Menu Favoritmu</h2>
+
+  <!-- FILTER -->
+  <div class="filter">
+    <button onclick="filterMenu('all')" class="active">Semua</button>
+    <button onclick="filterMenu('utama')">Utama</button>
+    <button onclick="filterMenu('paket')">Paket</button>
+    <button onclick="filterMenu('camilan')">Camilan</button>
+    <button onclick="filterMenu('minuman')">Minuman</button>
+  </div>
+
+  <!-- CARD -->
+  <div class="menu-grid">
+
+    <div class="card utama">
+        <span class="fav">★ Faforit</span>
+        <img src="images/menu1.jpeg">
+        <h4>Nasi Goreng Spesial</h4>
+        <p class="=harga">RP 35.000</p>
+    </div>
+
+    <div class="card utama">
+        <span class="fav">★ Faforit</span>
+        <img src="images/menu2.jpg">
+        <h4>Sate Ayam Madura</h4>
+        <p class="=harga">RP 40.000</p>
+    </div>
+
+    <div class="card utama">
+        <span class="fav">★ Faforit</span>
+        <img src="images/menu3.jpg">
+        <h4>Gado-Gado Betawi</h4>
+        <p class="=harga">RP 25.000</p>
+    </div>
+
+    <div class="card utama">
+        <span class="fav">★ Faforit</span>
+        <img src="images/menu4.jpg">
+        <h4>Rendang Daging Sapi</h4>
+        <p class="=harga">RP 55.000</p>
+    </div>
+
+    <div class="card paket">
+      <span class="fav">★ Favorit</span>
+      <img src="images/menu5.jpg">
+      <h4>Paket Hemat Kenyang</h4>
+      <p class="harga">Rp 38.000</p>
+    </div>
+    
+    <div class="card camilan">
+      <span class="fav">★ Favorit</span>
+      <img src="images/menu6.jpg">
+      <h4>Pisang Goreng Keju</h4>
+      <p class="harga">Rp 18.000</p>
+    </div>
+
+    <div class="card camilan">
+      <span class="fav">★ Favorit</span>
+      <img src="images/menu7.jpg">
+      <h4>Mendoan Banyumas</h4>
+      <p class="harga">Rp 15.000</p>
+    </div>
+
+    <div class="card Minuman">
+      <span class="fav">★ Favorit</span>
+      <img src="images/menu8.jpg">
+      <h4>Es Teh Manis</h4>
+      <p class="harga">Rp 5.000</p>
+    </div>
+
+     <div class="card Minuman">
+      <span class="fav">★ Favorit</span>
+      <img src="images/menu9.jpg">
+      <h4>Es Jeruk Peras</h4>
+      <p class="harga">Rp 12.000</p>
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
